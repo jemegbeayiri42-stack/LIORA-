@@ -6,19 +6,16 @@
   <meta name="theme-color" content="#100d0a" />
   <title>Dashboard · Liora</title>
   <style>
-    :root{color-scheme:dark;--bg:#100d0a;--header:#17110c;--surface:#19140f;--card:#211a12;--card2:#271d12;--line:rgba(232,173,67,.22);--gold:#e8ad43;--gold-light:#ffd27a;--text:#f7f1e7;--muted:#b9ad9c;--green:#9bd6a0;--rose:#e8a09a}
-    *{box-sizing:border-box}html{min-height:100%;background:var(--bg);scroll-behavior:smooth}body{margin:0;min-height:100vh;padding-bottom:calc(86px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at 80% 0%,#342311 0,transparent 34rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}button,a{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:10;background:rgba(16,13,10,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.topbar-inner{width:min(760px,100%);min-height:76px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:46px;height:46px;display:grid;place-items:center;border:2px solid var(--gold);border-radius:15px;color:var(--gold-light);font:700 28px Georgia,serif}.brand-name{display:block;font:800 20px/1 Georgia,serif;letter-spacing:.08em}.brand-tag{display:block;margin-top:5px;color:var(--muted);font-size:9px;letter-spacing:.17em;text-transform:uppercase}.avatar{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--card2);color:var(--gold-light);font-weight:800;cursor:pointer}.main{width:min(720px,100%);margin:auto;padding:25px 22px 32px}.panel[hidden]{display:none!important}.welcome{margin:8px 0 1px;color:var(--muted);font-size:15px}.member-name{margin:0 0 22px;font:600 clamp(30px,7vw,42px)/1.15 Georgia,serif;letter-spacing:-.03em}.eyebrow{margin:0 0 8px;color:var(--gold-light);font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.card{margin-top:16px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,var(--card2),var(--surface));padding:20px}.status-card{padding:21px;border-color:rgba(232,173,67,.45);background:linear-gradient(145deg,#281d12,#1b140e)}.status-title{display:flex;align-items:center;gap:9px;margin:0 0 14px;color:var(--gold-light);font-size:14px;font-weight:850;letter-spacing:.06em}.status-line{margin:9px 0;font-size:15px}.plan-name{color:var(--gold-light);font-weight:800}.price{color:var(--gold-light);font-weight:800}.muted{color:var(--muted)}.status-note{margin:12px 0 17px;color:var(--muted);font-size:13px;line-height:1.55}.button{display:inline-flex;min-height:45px;align-items:center;justify-content:center;padding:10px 18px;border:1px solid transparent;border-radius:999px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#211507;font-size:14px;font-weight:800;cursor:pointer}.button:hover{filter:brightness(1.06)}.button-outline{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}.balance-card{padding:24px;border:1px solid rgba(255,210,122,.3);border-radius:28px;background:radial-gradient(ellipse at 100% 0%,#694719 0,transparent 55%),linear-gradient(135deg,#382710,#21170d 70%,#19130e)}.balance-label{margin:0;color:#e8d3ad;font-size:11px;font-weight:850;letter-spacing:.16em}.balance{margin:8px 0 0;color:#fff8e8;font:700 clamp(44px,11vw,64px)/1.1 Georgia,serif;letter-spacing:-.05em}.currency-toggle{padding:6px 0;border:0;background:transparent;color:var(--gold-light);font-size:13px;font-weight:750;cursor:pointer}.balance-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}.balance-actions .button{min-height:48px;padding:9px 10px;font-size:13px}.section{margin-top:28px}.section-title{margin:0 0 12px;font:600 23px/1.2 Georgia,serif}.feature-list{display:grid;gap:12px;margin:14px 0 0;padding:0;list-style:none}.feature-list li{display:flex;gap:10px;color:var(--muted);font-size:14px;line-height:1.45}.feature-list li::before{content:"✓";flex:0 0 auto;color:var(--gold-light);font-weight:900}.disclaimer{margin:14px 0 0;padding:12px 13px;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;background:rgba(255,255,255,.035);color:var(--muted);font-size:12px;line-height:1.55}.opportunity-list{display:grid;gap:10px}.opportunity{padding:16px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(135deg,#211a12,#19140f)}.opportunity-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.opportunity strong{display:block;font-size:15px}.opportunity p{margin:5px 0 0;color:var(--muted);font-size:13px;line-height:1.5}.amount{flex:0 0 auto;color:var(--gold-light);font:700 17px Georgia,serif;text-align:right}.amount small{display:block;color:var(--muted);font:500 10px/1.3 system-ui,sans-serif}.detail-grid{display:grid;gap:11px}.detail{display:flex;gap:12px;padding:15px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}.detail-icon{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:rgba(232,173,67,.12);color:var(--gold-light);font-size:17px}.detail h3{margin:1px 0 4px;font-size:14px}.detail p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.profile-card{padding:17px}.profile-row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.profile-row:last-child{border:0}.profile-row span{color:var(--muted)}.profile-row strong{text-align:right;overflow-wrap:anywhere}.support-card{text-align:center;padding:23px}.support-symbol{width:48px;height:48px;margin:0 auto 12px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--gold-light);font-size:21px}.support-card h2{margin:0;font:600 22px Georgia,serif}.support-card p{color:var(--muted);font-size:13px;line-height:1.6}.phone{color:var(--gold-light);font-weight:800;letter-spacing:.04em}.bottom-nav{position:fixed;right:0;bottom:0;left:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 0 calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(25,20,15,.97);backdrop-filter:blur(14px)}.bottom-nav button{min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;background:transparent;color:var(--muted);font-size:10px;font-weight:750;cursor:pointer}.nav-icon{color:inherit;font-size:21px;line-height:1}.bottom-nav button.active{color:var(--gold-light)}button:focus-visible,a:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}[hidden]{display:none!important}
-    @media(min-width:600px){.topbar-inner{min-height:82px}.main{padding-top:30px}.status-card,.balance-card{padding:25px}.opportunity-list.two-col{grid-template-columns:1fr 1fr}.bottom-nav button{font-size:11px}}
-    @media(max-width:360px){.main{padding-right:14px;padding-left:14px}.topbar-inner{padding-right:15px;padding-left:15px}.card{padding:17px}.status-card{padding:18px}.balance-actions{grid-template-columns:1fr}.bottom-nav button{font-size:9px}}
+    :root{color-scheme:dark;--bg:#100d0a;--surface:#19140f;--card:#211a12;--card2:#281d12;--line:rgba(232,173,67,.22);--gold:#e8ad43;--gold-light:#ffd27a;--text:#f7f1e7;--muted:#b9ad9c;--green:#65d2ad;--rose:#ef8291}
+    *{box-sizing:border-box}html{min-height:100%;background:var(--bg);scroll-behavior:smooth}body{margin:0;min-height:100vh;padding-bottom:calc(76px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at 80% 0%,#342311 0,transparent 34rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}button,a{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(16,13,10,.95);backdrop-filter:blur(14px)}.topbar-inner{width:min(520px,100%);min-height:66px;margin:auto;padding:9px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:40px;height:40px;display:grid;place-items:center;border:2px solid var(--gold);border-radius:50%;color:var(--gold-light);font:700 24px Georgia,serif}.brand-name{display:block;font:800 18px/1 Georgia,serif;letter-spacing:.09em}.brand-tag{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}.avatar{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:#392717;color:var(--gold-light);font-weight:800;cursor:pointer}.main{width:min(520px,100%);margin:auto;padding:20px 18px 26px}.panel[hidden]{display:none!important}.welcome{margin:5px 0 0;color:var(--muted);font-size:14px}.member-name{margin:0 0 17px;font:600 clamp(27px,7vw,34px)/1.15 Georgia,serif;letter-spacing:-.03em}.card{margin-top:14px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,var(--card2),var(--surface));padding:17px}.status-card{border-color:rgba(232,173,67,.36);background:linear-gradient(145deg,#281d12,#1b140e)}.status-title{display:flex;align-items:center;gap:8px;margin:0 0 11px;color:var(--rose);font-size:13px;font-weight:850;letter-spacing:.055em}.status-line{margin:7px 0;font-size:14px}.plan-name,.price{color:var(--gold-light);font-weight:800}.status-note{margin:10px 0 13px;color:var(--muted);font-size:12px;line-height:1.5}.button{display:inline-flex;min-height:42px;align-items:center;justify-content:center;padding:9px 16px;border:1px solid transparent;border-radius:999px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#211507;font-size:13px;font-weight:800;cursor:pointer}.button:hover{filter:brightness(1.07)}.button-outline{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}.balance-card{padding:20px;border-color:rgba(255,210,122,.32);background:radial-gradient(ellipse at 100% 0%,#674519 0,transparent 57%),linear-gradient(135deg,#3b2914,#21170d 72%,#19130e)}.balance-label{margin:0;color:#e8d3ad;font-size:10px;font-weight:850;letter-spacing:.15em}.balance{margin:5px 0 0;color:#fff8e8;font:700 clamp(42px,11vw,56px)/1.08 Georgia,serif;letter-spacing:-.045em}.currency-toggle{padding:5px 0;border:0;background:transparent;color:var(--gold-light);font-size:12px;font-weight:750;cursor:pointer}.balance-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px}.balance-actions .button{min-height:45px;padding:8px;font-size:13px}.disclaimer{margin:10px 2px 0;color:var(--muted);font-size:11px;line-height:1.5}.section{margin-top:23px}.section-title{margin:0 0 10px;font:600 20px/1.2 Georgia,serif}.eyebrow{margin:0 0 6px;color:var(--gold-light);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.intro{margin:0;color:var(--muted);font-size:12px;line-height:1.6}.feature-list{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}.feature-list li{display:flex;gap:9px;color:var(--muted);font-size:12px;line-height:1.45}.feature-list li::before{content:"✓";flex:0 0 auto;color:var(--gold-light);font-weight:900}.opportunity-list{display:grid;gap:9px}.opportunity{padding:13px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#211a12,#19140f)}.opportunity-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.opportunity strong{display:block;font-size:13px}.opportunity p{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.45}.amount{flex:0 0 auto;color:var(--gold-light);font:700 15px Georgia,serif;text-align:right}.amount small{display:block;color:var(--muted);font:500 9px/1.3 system-ui,sans-serif}.detail-grid{display:grid;gap:9px}.detail{display:flex;gap:11px;padding:13px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}.detail-icon{flex:0 0 31px;width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:rgba(232,173,67,.12);color:var(--gold-light);font-size:13px;font-weight:800}.detail h3{margin:1px 0 3px;font-size:13px}.detail p{margin:0;color:var(--muted);font-size:11px;line-height:1.45}.profile-card{padding:14px}.profile-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.profile-row:last-child{border:0}.profile-row span{color:var(--muted)}.profile-row strong{text-align:right;overflow-wrap:anywhere}.support-card{text-align:center;padding:20px}.support-symbol{width:42px;height:42px;margin:0 auto 10px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--gold-light);font-size:19px}.support-card h2{margin:0;font:600 20px Georgia,serif}.support-card p{color:var(--muted);font-size:12px;line-height:1.55}.phone{color:var(--gold-light)!important;font-weight:800;letter-spacing:.04em}.bottom-nav{position:fixed;right:0;bottom:0;left:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);padding:5px 0 calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(25,20,15,.97);backdrop-filter:blur(14px)}.bottom-nav button{min-height:51px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;background:transparent;color:var(--muted);font-size:9px;font-weight:750;cursor:pointer}.nav-icon{color:inherit;font-size:19px;line-height:1}.bottom-nav button.active{color:var(--gold-light)}button:focus-visible,a:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+    @media(min-width:600px){.topbar-inner{min-height:70px}.main{padding-top:25px}.card{padding:19px}.balance-card{padding:22px}.section-title{font-size:22px}.opportunity-list.two-col{grid-template-columns:1fr 1fr}.bottom-nav button{font-size:10px}}
+    @media(max-width:360px){.main{padding-right:13px;padding-left:13px}.topbar-inner{padding-right:13px;padding-left:13px}.card{padding:15px}.balance-card{padding:17px}.balance-actions{gap:7px}.balance-actions .button{font-size:12px}.bottom-nav button{font-size:8px}}
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="dashboard.html" aria-label="Liora dashboard home">
-        <span class="brand-mark" aria-hidden="true">L</span>
-        <span><b class="brand-name">LIORA</b><small class="brand-tag">Powering possibility</small></span>
-      </a>
+      <a class="brand" href="dashboard.html" aria-label="Liora dashboard home"><span class="brand-mark" aria-hidden="true">L</span><span><b class="brand-name">LIORA</b><small class="brand-tag">Powering possibility</small></span></a>
       <button class="avatar" type="button" onclick="signOut()" title="Sign out" aria-label="Sign out" id="avatar">L</button>
     </div>
   </header>
@@ -29,34 +26,34 @@
       <h1 class="member-name" id="member-name">Liora member</h1>
 
       <article class="card status-card">
-        <p class="status-title"><span aria-hidden="true">◈</span> MEMBERSHIP STATUS</p>
-        <p class="status-line">Plan: <span class="plan-name">Full Shareholder Membership</span></p>
-        <p class="status-line">Membership price: <span class="price">₦15,000</span></p>
-        <p class="status-note">Membership verification and payment confirmation are handled by Liora. Contact support to check your account status and next steps.</p>
-        <a class="button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Contact support</a>
+        <p class="status-title"><span aria-hidden="true">🔒</span> NOT ACTIVATED</p>
+        <p class="status-line">Selected plan: <span class="plan-name">FULL SHAREHOLDER</span></p>
+        <p class="status-line">Membership amount: <span class="price">₦15,000</span></p>
+        <p class="status-note">Membership features and any account funds remain subject to payment verification and activation by Liora.</p>
+        <a class="button" href="activation.html?intent=activate">Activate now</a>
       </article>
 
       <article class="card balance-card">
         <p class="balance-label">AVAILABLE BALANCE</p>
-        <p class="balance" id="balance">₦0</p>
-        <button class="currency-toggle" id="currency-toggle" type="button" onclick="toggleCurrency()">Show in dollar ($)</button>
+        <p class="balance" id="balance">₦15,000</p>
+        <button class="currency-toggle" id="currency-toggle" type="button" onclick="toggleCurrency()">Show illustrative dollar amount ($)</button>
         <div class="balance-actions">
-          <button class="button" type="button" onclick="showTab('membership')">Membership details</button>
-          <button class="button button-outline" type="button" onclick="showTab('wallet')">Wallet &amp; payouts</button>
+          <a class="button" href="activation.html?intent=activate">Activate</a>
+          <a class="button button-outline" href="activation.html?intent=withdraw">Withdraw</a>
         </div>
       </article>
-      <p class="disclaimer">Your displayed balance is a placeholder until verified account balance information is available. Earnings and dividends are not guaranteed.</p>
+      <p class="disclaimer">₦15,000 is the membership amount displayed here, not a verified or withdrawable wallet balance. Activation and withdrawal require account and payment verification.</p>
 
       <article class="card">
         <p class="eyebrow">Energy · Commerce · Opportunity</p>
         <h2 class="section-title">Welcome to Liora</h2>
-        <p class="muted" style="margin:0;font-size:13px;line-height:1.65">Liora is a production and e-commerce platform focused on electricity and finance, working in partnership with a power-supply producer of power banks and solar products.</p>
+        <p class="intro">Liora is a production and e-commerce platform focused on electricity and finance, in partnership with a producer of power banks and solar products.</p>
         <ul class="feature-list">
           <li>One Full Shareholder Membership plan priced at ₦15,000.</li>
           <li>The membership offer describes a company power bank delivered to your doorstep and ₦15,000 in share capital.</li>
           <li>Explore shareholder dividends, TradeForYou, TradeBetYou, product recommendations, and Liora Influencer opportunities.</li>
         </ul>
-        <p class="disclaimer">Review delivery, share-capital, eligibility, dividend, payout, and withdrawal conditions before making a payment.</p>
+        <p class="disclaimer">Review delivery, share-capital, eligibility, dividend, payout, and withdrawal terms before making a payment. Earnings are not guaranteed.</p>
       </article>
 
       <section class="section">
@@ -76,90 +73,37 @@
     <section class="panel" id="tab-earn" hidden>
       <p class="eyebrow">Participation opportunities</p>
       <h1 class="member-name">Ways to earn</h1>
-      <p class="status-note">These are potential earning opportunities described by Liora. Eligibility, activity limits, platform rules, company performance, and payout terms apply.</p>
+      <p class="intro" style="margin-bottom:14px">Potential opportunities described by Liora. Eligibility, activity limits, platform rules, company performance, and payout terms apply.</p>
       <div class="opportunity-list">
         <article class="opportunity"><div class="opportunity-top"><strong>Weekly shareholder dividends</strong><span class="amount">Up to $10<small>weekly potential</small></span></div><p>Described as a dividend or profit paid directly to a bank account. Actual dividends are subject to company and membership terms and are not guaranteed.</p></article>
         <article class="opportunity"><div class="opportunity-top"><strong>TradeForYou</strong><span class="amount">₦5k–₦10k<small>daily potential</small></span></div><p>Potential earnings via the TradeForYou option, subject to platform rules and eligibility.</p></article>
         <article class="opportunity"><div class="opportunity-top"><strong>TradeBetYou</strong><span class="amount">₦5k–₦10k<small>daily potential</small></span></div><p>Potential earnings via the TradeBetYou option, subject to platform rules and eligibility.</p></article>
-        <article class="opportunity"><div class="opportunity-top"><strong>Product recommendations</strong><span class="amount">₦2k each<small>up to 3 products or brands daily</small></span></div><p>Potential reward for each eligible recommendation. Applicable limits and terms apply.</p></article>
+        <article class="opportunity"><div class="opportunity-top"><strong>Product recommendations</strong><span class="amount">₦2k each<small>up to 3 daily</small></span></div><p>Potential reward for eligible recommendations. Applicable limits and terms apply.</p></article>
         <article class="opportunity"><div class="opportunity-top"><strong>Liora Influencer posts</strong><span class="amount">₦2k per view<small>up to 3 posts daily</small></span></div><p>The described opportunity is subject to eligible views and applicable view and payout rules.</p></article>
-        <article class="opportunity"><div class="opportunity-top"><strong>Combined daily opportunities</strong><span class="amount">₦10k–₦30k<small>potential only</small></span></div><p>A stated potential range—not guaranteed or promised income. Actual results depend on participation and the applicable terms.</p></article>
+        <article class="opportunity"><div class="opportunity-top"><strong>Combined daily opportunities</strong><span class="amount">₦10k–₦30k<small>potential only</small></span></div><p>A stated potential range—not guaranteed or promised income. Actual results depend on participation and applicable terms.</p></article>
       </div>
       <p class="disclaimer">Review the current terms before relying on any potential earning or dividend figure.</p>
-    </section>
-
-    <section class="panel" id="tab-membership" hidden>
-      <p class="eyebrow">One plan · One membership</p>
-      <h1 class="member-name">Full Shareholder Membership</h1>
-      <article class="card balance-card">
-        <p class="balance-label">MEMBERSHIP PRICE</p>
-        <p class="balance" style="font-size:clamp(42px,10vw,58px)">₦15,000</p>
-        <p class="status-note" style="margin-bottom:0">There is one membership option—no Basic or Premium packages.</p>
-      </article>
-      <article class="card">
-        <h2 class="section-title">Membership offer</h2>
-        <ul class="feature-list">
-          <li>Company power bank delivered to your doorstep, subject to delivery terms.</li>
-          <li>₦15,000 share capital, as described in the membership offer.</li>
-          <li>Access to the listed platform opportunities, subject to eligibility and terms.</li>
-        </ul>
-        <p class="disclaimer">Confirm shareholder documentation, product delivery, share-capital arrangements, dividends, and withdrawal conditions with Liora support before paying. Potential earnings are not guaranteed.</p>
-      </article>
-      <div class="detail-grid section">
-        <article class="detail"><span class="detail-icon" aria-hidden="true">01</span><div><h3>Review</h3><p>Read the membership and platform terms carefully.</p></div></article>
-        <article class="detail"><span class="detail-icon" aria-hidden="true">02</span><div><h3>Register</h3><p>Create your Liora account and review the ₦15,000 membership plan.</p></div></article>
-        <article class="detail"><span class="detail-icon" aria-hidden="true">03</span><div><h3>Confirm</h3><p>Follow official instructions for payment, shareholder details, and product delivery.</p></div></article>
-        <article class="detail"><span class="detail-icon" aria-hidden="true">04</span><div><h3>Participate</h3><p>Explore available activities and confirm their eligibility rules.</p></div></article>
-      </div>
-      <a class="button" style="margin-top:17px" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Ask Liora support</a>
     </section>
 
     <section class="panel" id="tab-wallet" hidden>
       <p class="eyebrow">Account funds</p>
       <h1 class="member-name">Wallet</h1>
-      <article class="card balance-card">
-        <p class="balance-label">AVAILABLE BALANCE</p>
-        <p class="balance">₦0</p>
-        <p class="status-note">A verified account balance will appear here when balance information is available.</p>
-      </article>
-      <article class="card">
-        <h2 class="section-title">Withdrawals &amp; payouts</h2>
-        <p class="muted" style="font-size:13px">For payout availability, withdrawal conditions, or questions about your balance, contact Liora support and confirm the current terms.</p>
-        <a class="button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Contact support</a>
-      </article>
-      <p class="disclaimer">The balance shown is a placeholder and does not represent verified funds or earnings.</p>
+      <article class="card balance-card"><p class="balance-label">DISPLAYED MEMBERSHIP AMOUNT</p><p class="balance">₦15,000</p><p class="status-note">This is the listed membership amount, not a verified withdrawable balance. Contact Liora support about activation and account verification.</p><div class="balance-actions"><a class="button" href="activation.html?intent=activate">Activate</a><a class="button button-outline" href="activation.html?intent=withdraw">Withdraw</a></div></article>
+      <article class="card"><h2 class="section-title">Withdrawals &amp; payouts</h2><p class="intro">Confirm payout availability, withdrawal conditions, and your verified balance with Liora support.</p><a class="button" style="margin-top:13px" href="activation.html?intent=withdraw">Continue to activation</a></article>
+      <p class="disclaimer">The displayed membership amount does not represent verified funds or earnings.</p>
     </section>
 
     <section class="panel" id="tab-history" hidden>
-      <p class="eyebrow">Account activity</p>
-      <h1 class="member-name">History</h1>
-      <article class="card support-card">
-        <div class="support-symbol" aria-hidden="true">◷</div>
-        <h2>Transactions</h2>
-        <p>Payment and account activity will appear here when transaction records are available.</p>
-        <p>No transaction records are currently connected to this dashboard.</p>
-      </article>
+      <p class="eyebrow">Account activity</p><h1 class="member-name">History</h1>
+      <article class="card support-card"><div class="support-symbol" aria-hidden="true">◷</div><h2>Transactions</h2><p>Payment and account activity will appear here when transaction records are available.</p><p>No transaction records are currently connected to this dashboard.</p></article>
     </section>
 
     <section class="panel" id="tab-profile" hidden>
-      <p class="eyebrow">Your account</p>
-      <h1 class="member-name">My profile</h1>
+      <p class="eyebrow">Your account</p><h1 class="member-name">My profile</h1>
       <article class="card profile-card">
-        <div class="profile-row"><span>Name</span><strong id="profile-name">Liora member</strong></div>
-        <div class="profile-row"><span>Username</span><strong id="profile-username">—</strong></div>
-        <div class="profile-row"><span>Email</span><strong id="profile-email">—</strong></div>
-        <div class="profile-row"><span>Phone</span><strong id="profile-phone">—</strong></div>
-        <div class="profile-row"><span>Country</span><strong id="profile-country">—</strong></div>
-        <div class="profile-row"><span>Membership</span><strong>Full Shareholder</strong></div>
-        <div class="profile-row"><span>Plan price</span><strong>₦15,000</strong></div>
+        <div class="profile-row"><span>Name</span><strong id="profile-name">Liora member</strong></div><div class="profile-row"><span>Username</span><strong id="profile-username">—</strong></div><div class="profile-row"><span>Email</span><strong id="profile-email">—</strong></div><div class="profile-row"><span>Phone</span><strong id="profile-phone">—</strong></div><div class="profile-row"><span>Country</span><strong id="profile-country">—</strong></div><div class="profile-row"><span>Membership</span><strong>Full Shareholder</strong></div><div class="profile-row"><span>Plan price</span><strong>₦15,000</strong></div>
       </article>
-      <article class="card support-card">
-        <div class="support-symbol" aria-hidden="true">✦</div>
-        <h2>Talk to Liora support</h2>
-        <p>Ask about the membership plan, product delivery, share capital, earning options, or current platform terms.</p>
-        <p class="phone">08101137540</p>
-        <a class="button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">WhatsApp support</a>
-      </article>
+      <article class="card support-card"><div class="support-symbol" aria-hidden="true">✦</div><h2>Talk to Liora support</h2><p>Ask about membership, product delivery, share capital, earning options, or current platform terms.</p><p class="phone">08101137540</p><a class="button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">WhatsApp support</a></article>
     </section>
   </main>
 
@@ -172,33 +116,27 @@
   </nav>
 
   <script>
-    const dashboardTabs = ["home", "earn", "membership", "wallet", "history", "profile"];
-
+    const dashboardTabs = ["home", "earn", "wallet", "history", "profile"];
     function showTab(name) {
       dashboardTabs.forEach((tab) => {
         const panel = document.getElementById(`tab-${tab}`);
         if (panel) panel.hidden = tab !== name;
       });
-      document.querySelectorAll(".bottom-nav [data-tab]").forEach((button) => {
-        button.classList.toggle("active", button.dataset.tab === name);
-      });
+      document.querySelectorAll(".bottom-nav [data-tab]").forEach((button) => button.classList.toggle("active", button.dataset.tab === name));
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
-
     function toggleCurrency() {
       const balance = document.getElementById("balance");
       const button = document.getElementById("currency-toggle");
       const showingDollars = button.dataset.usd === "true";
-      balance.textContent = showingDollars ? "₦0" : "$0.00";
-      button.textContent = showingDollars ? "Show in dollar ($)" : "Show in naira (₦)";
+      balance.textContent = showingDollars ? "₦15,000" : "$15.00*";
+      button.textContent = showingDollars ? "Show illustrative dollar amount ($)" : "Show in naira (₦)";
       button.dataset.usd = String(!showingDollars);
     }
-
     function signOut() {
       localStorage.removeItem("liora_session_v1");
       location.href = "login.html";
     }
-
     try {
       const email = localStorage.getItem("liora_session_v1");
       const users = JSON.parse(localStorage.getItem("liora_users_v1") || "[]");
@@ -214,7 +152,7 @@
         document.getElementById("avatar").textContent = name.charAt(0).toUpperCase();
       }
     } catch {
-      // Retain default profile details if saved account data is unavailable.
+      // Keep the default profile when saved account details are unavailable.
     }
   </script>
 </body>
