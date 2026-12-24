@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#100d0a" />
+  <title>Dashboard · Liora</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dash-body">
+  <header class="dash-top">
+    <a class="logo" href="dashboard.html" aria-label="Liora dashboard">
+      <span><b>LIORA</b><small>Powering possibility</small></span>
+    </a>
+    <a class="avatar" href="login.html" title="Return to login" aria-label="Return to login">L</a>
+  </header>
+
+  <main class="dash-main">
+    <section id="tab-home" class="dash-tab">
+      <p class="welcome">Welcome to your</p>
+      <h1 class="dash-name">Liora dashboard</h1>
+
+      <div class="status-card">
+        <p class="status-line">Full Shareholder Membership</p>
+        <p class="status-meta">Membership plan: <span class="gold-text">₦15,000</span></p>
+        <p class="status-help">Review your membership, product delivery, share-capital, and platform terms with Liora support. This page does not confirm payment or account activation.</p>
+        <a class="gold-btn dash-btn" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Ask Liora support</a>
+      </div>
+
+      <div class="bal">
+        <p class="bal-label">Membership overview</p>
+        <p class="bal-amount" style="font-size:25px">Power bank + share capital</p>
+        <p class="muted">The membership offer describes a company power bank delivered to your doorstep and ₦15,000 in share capital. Confirm all terms directly with Liora.</p>
+        <div class="bal-actions">
+          <a class="gold-btn" href="register.html">Membership details</a>
+          <a class="ghost-btn" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Contact support</a>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <h2>About earning opportunities</h2>
+        <ul class="feat-list">
+          <li>Platform activities may include dividends, TradeForYou, TradeBetYou, product recommendations, and Liora Influencer posts.</li>
+          <li>Eligibility, payout rules, and other conditions apply. Earnings and dividends are not guaranteed.</li>
+          <li>Review the official terms before making a payment or relying on any potential return.</li>
+        </ul>
+      </div>
+
+      <h2 class="dash-h2">Explore Liora</h2>
+      <div class="modules">
+        <a class="mod" href="index.html#how-it-works"><div>How it works</div><small>Energy and commerce</small></a>
+        <a class="mod" href="index.html#membership"><div>Membership</div><small>One ₦15,000 plan</small></a>
+        <a class="mod" href="index.html#support"><div>Support</div><small>Contact Liora</small></a>
+        <a class="mod" href="register.html"><div>Get started</div><small>Review before joining</small></a>
+      </div>
+
+      <div class="ref-card">
+        <p class="bal-label">Need assistance?</p>
+        <p class="muted">For membership, delivery, share-capital, or platform questions, contact Liora support directly.</p>
+        <a class="ref-link" href="https://wa.me/2348101137540" target="_blank" rel="noopener">WhatsApp: 08101137540</a>
+      </div>
+    </section>
+
+    <section id="tab-earn" class="dash-tab hidden">
+      <h1 class="dash-name">Earning opportunities</h1>
+      <p class="muted">Liora describes several ways members may participate, including dividends, TradeForYou, TradeBetYou, product recommendations, and Liora Influencer posts.</p>
+      <div class="lock-box">Earnings and dividends are not guaranteed. Eligibility, activity requirements, company performance, and platform terms may affect actual results. Confirm the current rules with Liora support.</div>
+      <a class="gold-btn full" href="https://wa.me/2348101137540" target="_blank" rel="noopener" style="margin-top:16px">Ask about terms</a>
+    </section>
+
+    <section id="tab-membership" class="dash-tab hidden">
+      <h1 class="dash-name">Membership</h1>
+      <div class="prof-card">
+        <div class="prow"><span>Plan</span><strong>Full Shareholder Membership</strong></div>
+        <div class="prow"><span>Price</span><strong>₦15,000</strong></div>
+        <div class="prow"><span>Offer describes</span><strong>Power bank + ₦15,000 share capital</strong></div>
+      </div>
+      <p class="muted">Confirm delivery arrangements, shareholder documentation, payment instructions, and all applicable terms directly with Liora before paying.</p>
+      <a class="gold-btn full" href="index.html#membership">Review membership details</a>
+    </section>
+
+    <section id="tab-support" class="dash-tab hidden">
+      <h1 class="dash-name">Liora support</h1>
+      <div class="prof-card">
+        <p class="muted">Contact support about membership, product delivery, share capital, earning opportunities, or platform terms.</p>
+        <a class="violet-btn full" href="https://wa.me/2348101137540" target="_blank" rel="noopener">Contact WhatsApp support</a>
+        <p class="gold-text" style="margin-bottom:0">08101137540</p>
+      </div>
+      <p style="text-align:center;margin-top:14px"><a class="muted" href="index.html">Back to website</a></p>
+    </section>
+  </main>
+
+  <nav class="dash-nav" aria-label="Dashboard navigation">
+    <button class="active" type="button" data-tab="home"><span aria-hidden="true">⌂</span>Home</button>
+    <button type="button" data-tab="earn"><span aria-hidden="true">↗</span>Opportunities</button>
+    <button type="button" data-tab="membership"><span aria-hidden="true">◇</span>Membership</button>
+    <button type="button" data-tab="support"><span aria-hidden="true">✉</span>Support</button>
+  </nav>
+
+  <script>
+    const tabButtons = document.querySelectorAll('.dash-nav button');
+    const tabs = document.querySelectorAll('.dash-tab');
+    tabButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const selectedTab = button.dataset.tab;
+        tabs.forEach((tab) => tab.classList.toggle('hidden', tab.id !== `tab-${selectedTab}`));
+        tabButtons.forEach((item) => item.classList.toggle('active', item === button));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
