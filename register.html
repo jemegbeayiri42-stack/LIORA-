@@ -1,1 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#100d0a" />
+  <title>Create account · Liora</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="narrow" style="max-width:760px">
+    <div class="card">
+      <a class="logo" href="index.html" style="justify-content:center">
+        <span><b>LIORA</b><small>Powering possibility</small></span>
+      </a>
+      <h1 style="text-align:center;margin-top:18px">Create account</h1>
+      <p class="muted" style="text-align:center">Join Liora with the Full Shareholder Membership.</p>
+      <form onsubmit="registerForm(event)">
+        <label>Full name <input name="fullName" required /></label>
+        <label>Username <input name="username" required /></label>
+        <label>Email <input name="email" type="email" required /></label>
+        <label>Phone number <input name="phone" type="tel" required /></label>
+        <label>Country
+          <select name="country">
+            <option>Nigeria</option><option>Ghana</option><option>Kenya</option>
+            <option>South Africa</option><option>United Kingdom</option>
+            <option>United States</option><option>Canada</option><option>Other</option>
+          </select>
+        </label>
+        <label>Password
+          <span class="pw-wrap"><input id="pw" name="password" type="password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw')" aria-label="Show password">👁</button></span>
+        </label>
+        <label>Confirm password
+          <span class="pw-wrap"><input id="pw2" name="confirm" type="password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw2')" aria-label="Show password">👁</button></span>
+        </label>
+
+        <h2>Membership plan</h2>
+        <p class="muted">There is one membership option.</p>
+        <article class="plan selected" aria-label="Full Shareholder Membership, 15,000 naira">
+          <img src="images/1000032047.jpg" alt="Liora power-bank and solar products" />
+          <h3>Full Shareholder Membership</h3>
+          <p class="amount" style="font-size:28px">₦15,000</p>
+          <p class="tiny gold">MEMBERSHIP INCLUDES</p>
+          <ul class="checks">
+            <li>Company power bank delivered to your doorstep, subject to delivery terms</li>
+            <li>₦15,000 share capital, as described in the membership offer</li>
+            <li>Access to listed platform earning opportunities, subject to eligibility and terms</li>
+          </ul>
+          <p class="muted">Earnings and dividends are not guaranteed. Review the membership, delivery, share-capital, and payout terms before making a payment.</p>
+        </article>
+        <input type="radio" name="plan" value="full-shareholder" class="hidden" checked />
+        <p id="error" class="err"></p>
+        <button class="gold-btn full" type="submit" id="reg-btn">Create account</button>
+      </form>
+      <p class="muted" style="text-align:center;margin-top:18px">Already have an account? <a href="login.html" style="color:var(--primary);font-weight:700">Login</a></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
 
