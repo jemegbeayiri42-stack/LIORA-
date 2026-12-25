@@ -5,21 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#100d0a" />
   <title>Create account · Liora</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root{color-scheme:dark;--bg:#100d0a;--surface:#19140f;--surface2:#211a12;--gold:#e8ad43;--gold-light:#ffd27a;--text:#f7f1e7;--muted:#b9ad9c;--line:rgba(232,173,67,.2);--primary:#ffd27a}
+    body{display:block;min-height:100vh;padding:36px 16px;background:radial-gradient(ellipse at 80% 0%,#342311 0,transparent 34rem),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.narrow{width:min(760px,100%);margin:0 auto}.card{padding:clamp(20px,5vw,36px);background:linear-gradient(145deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:18px}    .logo{display:flex;align-items:center;gap:10px}.logo-mark{width:42px;height:42px;display:grid;place-items:center;flex:none}.logo-mark svg{display:block;width:100%;height:100%;overflow:visible}.logo b{display:block;font:700 22px Georgia,serif;letter-spacing:.08em}.logo small{display:block;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:-5px}.muted{color:var(--muted)}h1,h2{font-family:Georgia,serif}h2{margin-top:30px}form label{display:block;margin:17px 0 6px;font-weight:650}input,select{width:100%;margin-top:6px;padding:12px 13px;border:1px solid var(--line);border-radius:9px;background:#100d0a;color:var(--text);font:inherit}input:focus,select:focus{outline:2px solid var(--gold);outline-offset:2px}.pw-wrap{display:flex;gap:8px;align-items:center}.pw-wrap input{flex:1;min-width:0}.eye{margin-top:6px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--text);cursor:pointer}.plan{padding:18px;border:1px solid var(--gold);border-radius:14px;background:rgba(255,255,255,.02)}.plan img{display:block;width:100%;max-height:240px;object-fit:cover;border-radius:10px}.amount{color:var(--gold-light);font:500 28px Georgia,serif}.tiny{font-size:.86rem}.gold{color:var(--gold-light);font-size:.75rem;font-weight:800;letter-spacing:.13em}.checks{padding-left:20px;color:var(--muted)}.checks li{padding:4px 0}.checks li::marker{color:var(--gold)}.hidden{display:none}.err{color:#ff9b8e}.gold-btn{display:inline-flex;width:100%;justify-content:center;padding:12px 18px;border:0;border-radius:10px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#211507;font:750 1rem inherit;cursor:pointer}.full{margin-top:8px}
+  </style>
 </head>
 <body>
-  <div class="narrow" style="max-width:760px">
+  <div class="narrow">
     <div class="card">
       <a class="logo" href="index.html" style="justify-content:center">
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><defs><linearGradient id="liora-mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d00"/><stop offset="1" stop-color="#ffc928"/></linearGradient></defs><path fill="url(#liora-mark)" d="M16 4h32L29 31H4L16 4Zm-12 27h25l13 16H27L4 31Zm23 16h15l14 14-11 3-18-17Z"/></svg></span>
         <span><b>LIORA</b><small>Powering possibility</small></span>
       </a>
       <h1 style="text-align:center;margin-top:18px">Create account</h1>
       <p class="muted" style="text-align:center">Join Liora with the Full Shareholder Membership.</p>
-      <form onsubmit="registerForm(event)">
-        <label>Full name <input name="fullName" required /></label>
-        <label>Username <input name="username" required /></label>
-        <label>Email <input name="email" type="email" required /></label>
-        <label>Phone number <input name="phone" type="tel" required /></label>
+      <form id="register-form">
+        <label>Full name <input name="fullName" autocomplete="name" required /></label>
+        <label>Username <input name="username" autocomplete="username" required /></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required /></label>
+        <label>Phone number <input name="phone" type="tel" autocomplete="tel" required /></label>
         <label>Country
           <select name="country">
             <option>Nigeria</option><option>Ghana</option><option>Kenya</option>
@@ -28,10 +34,10 @@
           </select>
         </label>
         <label>Password
-          <span class="pw-wrap"><input id="pw" name="password" type="password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw')" aria-label="Show password">👁</button></span>
+          <span class="pw-wrap"><input id="pw" name="password" type="password" autocomplete="new-password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw')" aria-label="Show password">👁</button></span>
         </label>
         <label>Confirm password
-          <span class="pw-wrap"><input id="pw2" name="confirm" type="password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw2')" aria-label="Show password">👁</button></span>
+          <span class="pw-wrap"><input id="pw2" name="confirm" type="password" autocomplete="new-password" required minlength="8" /><button class="eye" type="button" onclick="togglePass('pw2')" aria-label="Show password">👁</button></span>
         </label>
 
         <h2>Membership plan</h2>
@@ -39,7 +45,7 @@
         <article class="plan selected" aria-label="Full Shareholder Membership, 15,000 naira">
           <img src="images/1000032047.jpg" alt="Liora power-bank and solar products" />
           <h3>Full Shareholder Membership</h3>
-          <p class="amount" style="font-size:28px">₦15,000</p>
+          <p class="amount">₦15,000</p>
           <p class="tiny gold">MEMBERSHIP INCLUDES</p>
           <ul class="checks">
             <li>Company power bank delivered to your doorstep, subject to delivery terms</li>
@@ -49,13 +55,19 @@
           <p class="muted">Earnings and dividends are not guaranteed. Review the membership, delivery, share-capital, and payout terms before making a payment.</p>
         </article>
         <input type="radio" name="plan" value="full-shareholder" class="hidden" checked />
-        <p id="error" class="err"></p>
+        <p id="error" class="err" role="alert"></p>
         <button class="gold-btn full" type="submit" id="reg-btn">Create account</button>
       </form>
       <p class="muted" style="text-align:center;margin-top:18px">Already have an account? <a href="login.html" style="color:var(--primary);font-weight:700">Login</a></p>
     </div>
   </div>
-  <script src="script.js"></script>
+  <script>
+    function togglePass(id){const field=document.getElementById(id);field.type=field.type==='password'?'text':'password'}
+    document.getElementById('register-form').addEventListener('submit',function(event){
+      event.preventDefault();
+      const error=document.getElementById('error');
+      error.textContent=document.getElementById('pw').value===document.getElementById('pw2').value?'':'Passwords do not match.';
+    });
+  </script>
 </body>
 </html>
-
