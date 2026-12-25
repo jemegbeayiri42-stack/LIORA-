@@ -29,19 +29,9 @@
       <p class="amount" id="amount">₦15,000</p>
       <p class="amount-note" id="amount-note">Membership amount · payment must be verified by Liora</p>
       <p class="reference" id="reference"></p>
-      <p class="instruction" id="instruction">Before sending any payment, ask support to confirm the official account details and current terms.</p>
-
-      <article class="payment-card" id="payment-card">
-        <h2>PAYMENT INFORMATION</h2>
-        <p><strong>Confirm official payment details before transferring.</strong></p>
-        <p>For your safety, this page does not display unverified recipient or account information. Contact Liora support to confirm the current official payment instructions and membership terms.</p>
-        <p class="warning">Do not transfer funds to a personal or third-party account unless you have independently confirmed it is an official Liora payment account. Earnings and dividends are not guaranteed, and payment alone does not activate your account.</p>
-      </article>
-
       <div class="actions">
         <button class="button" id="copy-button" type="button">COPY PAYMENT REFERENCE</button>
-        <a class="button primary" id="support-button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">MESSAGE SUPPORT ON WHATSAPP</a>
-        <a class="button primary" id="payment-confirm-button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">I HAVE MADE PAYMENT — CONFIRM ON WHATSAPP</a>
+        <a class="button primary" id="payment-confirm-button" href="https://wa.me/2347086862033" target="_blank" rel="noopener">CONFIRM PAYMENT</a>
       </div>
       <p class="status" id="copy-status" aria-live="polite"></p>
       <p class="notice" id="notice">Sending a message or payment does not activate your account. Activation is subject to payment and account verification by Liora.</p>
@@ -49,7 +39,7 @@
   </main>
 
   <script>
-    const supportNumber = "2348101137540";
+    const supportNumber = "2347086862033";
     const params = new URLSearchParams(location.search);
     const isWithdrawal = params.get("intent") === "withdraw";
     const referenceKey = "liora_payment_reference_v1";
@@ -66,7 +56,6 @@
     }
 
     const referenceEl = document.getElementById("reference");
-    const supportButton = document.getElementById("support-button");
     const confirmationButton = document.getElementById("payment-confirm-button");
     const copyButton = document.getElementById("copy-button");
     referenceEl.textContent = `Payment reference: ${reference}`;
@@ -81,15 +70,12 @@
       document.getElementById("amount").classList.add("hidden");
       document.getElementById("amount-note").classList.add("hidden");
       referenceEl.classList.add("hidden");
-      document.getElementById("instruction").textContent = "Share your account details with support securely and confirm the applicable withdrawal terms.";
-      document.getElementById("payment-card").classList.add("hidden");
       copyButton.classList.add("hidden");
-      confirmationButton.classList.add("hidden");
+      confirmationButton.textContent = "REQUEST WITHDRAWAL SUPPORT";
+      confirmationButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent("Hello Liora support, I would like to ask about my withdrawal eligibility and verified account balance.")}`;
       document.getElementById("notice").textContent = "A withdrawal request is not a guarantee of payout. Availability depends on your verified account balance and applicable terms.";
-      supportButton.textContent = "REQUEST WITHDRAWAL SUPPORT ON WHATSAPP";
-      supportButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent("Hello Liora support, I would like to ask about my withdrawal eligibility and verified account balance.")}`;
     } else {
-      supportButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent(`Hello Liora support, I am enquiring about activating my Full Shareholder Membership (₦15,000). My payment reference is ${reference}. Please confirm the official payment details and current terms.`)}`;
+      confirmationButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent(`Hello Liora support, I have made the payment for my Full Shareholder Membership (₦15,000). My payment reference is ${reference}. Please confirm receipt and verify my payment.`)}`;
     }
 
     copyButton.addEventListener("click", async () => {
