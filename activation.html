@@ -7,7 +7,7 @@
   <title>Account support · Liora</title>
   <style>
     :root{color-scheme:dark;--bg:#100d0a;--panel:#19140f;--line:rgba(232,173,67,.24);--text:#f7f1e7;--muted:#b9ad9c;--purple:#e8ad43;--pink:#ffd27a;--green:#9bd6a0}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#342311 0,transparent 36rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.topbar{width:min(720px,100%);margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:38px;height:38px;display:grid;place-items:center}.brand-mark svg{display:block;width:100%;height:100%}.brand-name{display:block;font:800 18px/1 Georgia,serif;letter-spacing:.09em}.brand-tag{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}.back{color:var(--muted);font-size:14px}.wrap{width:min(656px,calc(100% - 28px));margin:4px auto 42px}.panel{padding:clamp(23px,6vw,48px);border:1px solid var(--line);border-radius:36px;background:rgba(25,20,15,.94);box-shadow:0 24px 80px #0008;text-align:center}.eyebrow{margin:0;color:var(--gold-light);font-size:12px;font-weight:850;letter-spacing:.19em;text-transform:uppercase}.panel h1{margin:12px 0 8px;font:750 clamp(32px,8vw,54px)/1.05 Georgia,serif;letter-spacing:.01em}.lead{margin:0;color:var(--muted);font-size:clamp(16px,4vw,21px)}.plan{margin:24px 0 0;font-size:17px}.plan strong{color:#fff}.amount{margin:25px 0 0;color:var(--gold-light);font:800 clamp(48px,14vw,82px)/1 Georgia,serif;letter-spacing:-.04em}.amount-note{margin:14px 0 0;color:var(--muted);font-size:15px}.reference{margin:21px 0 0;color:var(--green);font-size:clamp(17px,4.6vw,23px);letter-spacing:.05em;overflow-wrap:anywhere}.instruction{max-width:490px;margin:25px auto;color:var(--muted);font-size:clamp(16px,4vw,20px)}    .payment-card{padding:22px;text-align:left;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#211a12,#19140f);box-shadow:0 14px 36px #0005}.payment-card h2{margin:0 0 11px;color:var(--gold-light);font-size:13px;letter-spacing:.16em}.payment-card p{margin:7px 0;color:var(--muted)}.payment-card strong{color:var(--text)}.payment-card .warning{margin-top:15px;font-size:13px}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0 0}.button{min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font-weight:800;cursor:pointer}.button.primary{border:0;background:linear-gradient(135deg,#ffd27a,#e8ad43);color:#211507}.button:hover{filter:brightness(1.1)}.notice{max-width:500px;margin:20px auto 0;color:var(--muted);font-size:14px}.status{min-height:22px;margin:7px 0 0;color:var(--green);font-size:13px}.hidden{display:none!important}button:focus-visible,a:focus-visible{outline:2px solid #ffd27a;outline-offset:3px}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#342311 0,transparent 36rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.topbar{width:min(720px,100%);margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:38px;height:38px;display:grid;place-items:center}.brand-mark svg{display:block;width:100%;height:100%}.brand-name{display:block;font:800 18px/1 Georgia,serif;letter-spacing:.09em}.brand-tag{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}.back{color:var(--muted);font-size:14px}.wrap{width:min(656px,calc(100% - 28px));margin:4px auto 42px}.panel{padding:clamp(23px,6vw,48px);border:1px solid var(--line);border-radius:36px;background:rgba(25,20,15,.94);box-shadow:0 24px 80px #0008;text-align:center}.eyebrow{margin:0;color:var(--gold-light);font-size:12px;font-weight:850;letter-spacing:.19em;text-transform:uppercase}.panel h1{margin:12px 0 8px;font:750 clamp(32px,8vw,54px)/1.05 Georgia,serif;letter-spacing:.01em}.lead{margin:0;color:var(--muted);font-size:clamp(16px,4vw,21px)}.plan{margin:24px 0 0;font-size:17px}.plan strong{color:#fff}.amount{margin:25px 0 0;color:var(--gold-light);font:800 clamp(48px,14vw,82px)/1 Georgia,serif;letter-spacing:-.04em}.amount-note{margin:14px 0 0;color:var(--muted);font-size:15px}.reference{margin:21px 0 0;color:var(--green);font-size:clamp(17px,4.6vw,23px);letter-spacing:.05em;overflow-wrap:anywhere}.instruction{max-width:490px;margin:25px auto;color:var(--muted);font-size:clamp(16px,4vw,20px)}    .payment-card{padding:22px;text-align:left;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#211a12,#19140f);box-shadow:0 14px 36px #0005}.payment-card h2{margin:0 0 11px;color:var(--gold-light);font-size:13px;letter-spacing:.16em}.payment-card p{margin:7px 0;color:var(--muted)}.payment-card strong{color:var(--text)}.payment-card .warning{margin-top:15px;font-size:13px}.timer-label{margin:24px 0 0;color:var(--muted);font-size:16px}.timer{margin:2px 0 16px;color:var(--gold-light);font:800 clamp(54px,15vw,82px)/1 Georgia,serif;letter-spacing:.02em}.transfer-note{max-width:490px;margin:18px auto;color:var(--muted);font-size:16px}.account-card{margin:20px 0 0;padding:22px;text-align:left;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#261b10,#1a140e);box-shadow:0 14px 36px #0005}.account-card h2{margin:0 0 16px;color:var(--gold-light);font-size:13px;letter-spacing:.16em}.account-provider{margin:0;color:var(--text);font-size:22px;font-weight:800}.account-number{margin:0;color:var(--gold-light);font-size:30px;font-weight:900;letter-spacing:.12em;overflow-wrap:anywhere}.account-name{margin:18px 0;color:var(--text);font-size:20px;font-weight:800}.account-instruction{color:var(--muted);font-size:15px}.copy-account{margin-top:10px}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0 0}.button{min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font-weight:800;cursor:pointer}.button.primary{border:0;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#211507}.button:hover{filter:brightness(1.1)}.notice{max-width:500px;margin:20px auto 0;color:var(--muted);font-size:14px}.status{min-height:22px;margin:7px 0 0;color:var(--green);font-size:13px}.hidden{display:none!important}button:focus-visible,a:focus-visible{outline:2px solid #ffd27a;outline-offset:3px}
     @media(max-width:460px){.topbar{padding:15px}.panel{border-radius:28px}.payment-card{padding:18px}.actions .button{width:100%}.wrap{margin-top:0}}
   </style>
 </head>
@@ -28,6 +28,17 @@
       <p class="plan" id="plan-line">Plan: <strong>FULL SHAREHOLDER</strong></p>
       <p class="amount" id="amount">₦15,000</p>
       <p class="amount-note" id="amount-note">Membership amount · payment must be verified by Liora</p>
+      <p class="timer-label">Payment time remaining</p>
+      <p class="timer" id="timer" aria-live="off">05:00</p>
+      <p class="transfer-note">Transfer exactly <strong>₦15,000</strong> to the account below.</p>
+      <div class="account-card" aria-label="Payment account details">
+        <h2>PAYMENT OPTION 1</h2>
+        <p class="account-provider">PAGA</p>
+        <p class="account-number" id="account-number">0559663811</p>
+        <p class="account-name">JEMEGBE AYIRI</p>
+        <p class="account-instruction">Pay exactly ₦15,000 for the Full Shareholder plan.</p>
+        <button class="button copy-account" id="copy-account-button" type="button">COPY ACCOUNT NUMBER</button>
+      </div>
       <p class="reference" id="reference"></p>
       <div class="actions">
         <button class="button" id="copy-button" type="button">COPY PAYMENT REFERENCE</button>
@@ -58,7 +69,27 @@
     const referenceEl = document.getElementById("reference");
     const confirmationButton = document.getElementById("payment-confirm-button");
     const copyButton = document.getElementById("copy-button");
+    const timerEl = document.getElementById("timer");
+    let secondsRemaining = 5 * 60;
+    const countdown = window.setInterval(() => {
+      secondsRemaining = Math.max(0, secondsRemaining - 1);
+      const minutes = String(Math.floor(secondsRemaining / 60)).padStart(2, "0");
+      const seconds = String(secondsRemaining % 60).padStart(2, "0");
+      timerEl.textContent = `${minutes}:${seconds}`;
+      if (secondsRemaining === 0) window.clearInterval(countdown);
+    }, 1000);
+
     referenceEl.textContent = `Payment reference: ${reference}`;
+
+    document.getElementById("copy-account-button").addEventListener("click", async () => {
+      const status = document.getElementById("copy-status");
+      try {
+        await navigator.clipboard.writeText("0559663811");
+        status.textContent = "Account number copied.";
+      } catch {
+        status.textContent = "Account number: 0559663811";
+      }
+    });
     confirmationButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent(`Hello Liora support, I have made the payment for my Full Shareholder Membership. My payment reference is ${reference}. Please confirm receipt and verify my payment.`)}`;
 
     if (isWithdrawal) {
