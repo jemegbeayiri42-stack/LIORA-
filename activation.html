@@ -1,1 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#160b24" />
+  <title>Account support · Liora</title>
+  <style>
+    :root{color-scheme:dark;--bg:#160b24;--panel:#1f1030;--line:#482568;--text:#f8f2ff;--muted:#c4b0d2;--purple:#a94cf0;--pink:#f46b8e;--green:#43d1a4}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#321442 0,transparent 36rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.topbar{width:min(720px,100%);margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:38px;height:38px;display:grid;place-items:center}.brand-mark svg{display:block;width:100%;height:100%}.brand-name{display:block;font:800 18px/1 Georgia,serif;letter-spacing:.09em}.brand-tag{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}.back{color:var(--muted);font-size:14px}.wrap{width:min(656px,calc(100% - 28px));margin:4px auto 42px}.panel{padding:clamp(23px,6vw,48px);border:1px solid var(--line);border-radius:36px;background:rgba(27,13,42,.86);box-shadow:0 24px 80px #08040b66;text-align:center}.eyebrow{margin:0;color:#c06aff;font-size:12px;font-weight:850;letter-spacing:.19em;text-transform:uppercase}.panel h1{margin:12px 0 8px;font:750 clamp(32px,8vw,54px)/1.05 Georgia,serif;letter-spacing:.01em}.lead{margin:0;color:var(--muted);font-size:clamp(16px,4vw,21px)}.plan{margin:24px 0 0;font-size:17px}.plan strong{color:#fff}.amount{margin:25px 0 0;color:var(--purple);font:800 clamp(48px,14vw,82px)/1 Georgia,serif;letter-spacing:-.04em}.amount-note{margin:14px 0 0;color:var(--muted);font-size:15px}.reference{margin:21px 0 0;color:var(--green);font-size:clamp(17px,4.6vw,23px);letter-spacing:.05em;overflow-wrap:anywhere}.instruction{max-width:490px;margin:25px auto;color:var(--muted);font-size:clamp(16px,4vw,20px)}.payment-card{padding:22px;text-align:left;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#28153a,#20112f)}.payment-card h2{margin:0 0 11px;color:#c06aff;font-size:13px;letter-spacing:.16em}.payment-card p{margin:7px 0;color:var(--muted)}.payment-card strong{color:var(--text)}.payment-card .warning{margin-top:15px;font-size:13px}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0 0}.button{min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font-weight:800;cursor:pointer}.button.primary{border:0;background:linear-gradient(100deg,#7935eb,#c019cf);color:white}.button:hover{filter:brightness(1.1)}.notice{max-width:500px;margin:20px auto 0;color:var(--muted);font-size:14px}.status{min-height:22px;margin:7px 0 0;color:var(--green);font-size:13px}.hidden{display:none!important}button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    @media(max-width:460px){.topbar{padding:15px}.panel{border-radius:28px}.payment-card{padding:18px}.actions .button{width:100%}.wrap{margin-top:0}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html" aria-label="Liora dashboard">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><defs><linearGradient id="liora-mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d00"/><stop offset="1" stop-color="#ffc928"/></linearGradient></defs><path fill="url(#liora-mark)" d="M16 4h32L29 31H4L16 4Zm-12 27h25l13 16H27L4 31Zm23 16h15l14 14-11 3-18-17Z"/></svg></span>
+      <span><b class="brand-name">LIORA</b><small class="brand-tag">Powering possibility</small></span>
+    </a>
+    <a class="back" href="dashboard.html">Back to dashboard</a>
+  </header>
 
+  <main class="wrap">
+    <section class="panel" aria-labelledby="page-title">
+      <p class="eyebrow" id="eyebrow">Account activation</p>
+      <h1 id="page-title">ACTIVATE YOUR MEMBERSHIP</h1>
+      <p class="lead" id="lead">Contact Liora support to confirm the current official payment details.</p>
+      <p class="plan" id="plan-line">Plan: <strong>FULL SHAREHOLDER</strong></p>
+      <p class="amount" id="amount">₦15,000</p>
+      <p class="amount-note" id="amount-note">Membership amount · payment must be verified by Liora</p>
+      <p class="reference" id="reference"></p>
+      <p class="instruction" id="instruction">Before sending any payment, ask support to confirm the official account details and current terms.</p>
+
+      <article class="payment-card" id="payment-card">
+        <h2>PAYMENT GUIDANCE</h2>
+        <p><strong>Confirm the account details first.</strong></p>
+        <p>Payment account information is not shown on this page. Contact Liora support directly to verify the correct recipient and payment instructions before transferring funds.</p>
+        <p class="warning">Do not send money to an account unless you have independently confirmed that it is an official Liora payment account.</p>
+      </article>
+
+      <div class="actions">
+        <button class="button" id="copy-button" type="button">COPY PAYMENT REFERENCE</button>
+        <a class="button primary" id="support-button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">MESSAGE SUPPORT ON WHATSAPP</a>
+        <a class="button primary" id="payment-confirm-button" href="https://wa.me/2348101137540" target="_blank" rel="noopener">I HAVE MADE PAYMENT — CONFIRM ON WHATSAPP</a>
+      </div>
+      <p class="status" id="copy-status" aria-live="polite"></p>
+      <p class="notice" id="notice">Sending a message or payment does not activate your account. Activation is subject to payment and account verification by Liora.</p>
+    </section>
+  </main>
+
+  <script>
+    const supportNumber = "2348101137540";
+    const params = new URLSearchParams(location.search);
+    const isWithdrawal = params.get("intent") === "withdraw";
+    const referenceKey = "liora_payment_reference_v1";
+    let reference = "";
+
+    try {
+      reference = localStorage.getItem(referenceKey) || "";
+      if (!reference) {
+        reference = `LIORA-${Date.now().toString(36).slice(-6).toUpperCase()}`;
+        localStorage.setItem(referenceKey, reference);
+      }
+    } catch {
+      reference = `LIORA-${Date.now().toString(36).slice(-6).toUpperCase()}`;
+    }
+
+    const referenceEl = document.getElementById("reference");
+    const supportButton = document.getElementById("support-button");
+    const confirmationButton = document.getElementById("payment-confirm-button");
+    const copyButton = document.getElementById("copy-button");
+    referenceEl.textContent = `Payment reference: ${reference}`;
+    confirmationButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent(`Hello Liora support, I have made the payment for my Full Shareholder Membership. My payment reference is ${reference}. Please confirm receipt and verify my payment.`)}`;
+
+    if (isWithdrawal) {
+      document.title = "Withdrawal support · Liora";
+      document.getElementById("eyebrow").textContent = "Withdrawal support";
+      document.getElementById("page-title").textContent = "WITHDRAWAL REQUEST";
+      document.getElementById("lead").textContent = "Contact Liora support to ask about your verified balance and withdrawal eligibility.";
+      document.getElementById("plan-line").classList.add("hidden");
+      document.getElementById("amount").classList.add("hidden");
+      document.getElementById("amount-note").classList.add("hidden");
+      referenceEl.classList.add("hidden");
+      document.getElementById("instruction").textContent = "Share your account details with support securely and confirm the applicable withdrawal terms.";
+      document.getElementById("payment-card").classList.add("hidden");
+      copyButton.classList.add("hidden");
+      confirmationButton.classList.add("hidden");
+      document.getElementById("notice").textContent = "A withdrawal request is not a guarantee of payout. Availability depends on your verified account balance and applicable terms.";
+      supportButton.textContent = "REQUEST WITHDRAWAL SUPPORT ON WHATSAPP";
+      supportButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent("Hello Liora support, I would like to ask about my withdrawal eligibility and verified account balance.")}`;
+    } else {
+      supportButton.href = `https://wa.me/${supportNumber}?text=${encodeURIComponent(`Hello Liora support, I am enquiring about activating my Full Shareholder Membership (₦15,000). My payment reference is ${reference}. Please confirm the official payment details and current terms.`)}`;
+    }
+
+    copyButton.addEventListener("click", async () => {
+      const status = document.getElementById("copy-status");
+      try {
+        await navigator.clipboard.writeText(reference);
+        status.textContent = "Payment reference copied.";
+      } catch {
+        status.textContent = `Your payment reference is ${reference}.`;
+      }
+    });
+  </script>
+</body>
+</html>
